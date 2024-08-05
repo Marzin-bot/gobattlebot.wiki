@@ -10,19 +10,22 @@ Welcome to the GoBattle.io BOT, developed by Samuel Marzin, also known as Kuwazy
 
 When you use the GoBattle.io BOT, we may collect the following information:
 
-Email Address: Required for authentication purposes.
-Password: Required for authentication purposes.
+Email Address (GoBattle.io): Required for authentication purposes.
+Password (GoBattle.io): Required for authentication purposes.
 Player Account Session Token: Used to maintain your authenticated session with the bot.
+
 3. How We Use Your Information
 
 The information collected is used solely for the purpose of authenticating your GoBattle.io account with the GoBattle.io BOT. Specifically:
 
 Email Address and Password: These are temporarily used to authenticate your account. They are not stored or retained after the authentication process is completed.
 Player Account Session Token: This is stored to keep your session active and to enable the bot to interact with your GoBattle.io account on your behalf.
+
 4. Data Retention
 
 Email Address and Password: These are discarded immediately after the authentication process.
 Player Account Session Token: This is stored for the duration of your session and is discarded when you log out or after a predetermined period of inactivity.
+
 5. Data Security
 
 We take the security of your data seriously and implement appropriate technical and organizational measures to protect your information from unauthorized access, alteration, disclosure, or destruction. However, please note that no method of transmission over the internet or method of electronic storage is completely secure.
@@ -38,6 +41,7 @@ You have the right to:
 Access and update your personal information.
 Withdraw your consent to the processing of your information by discontinuing the use of the GoBattle.io BOT.
 Request the deletion of your player account session token by contacting us.
+
 8. Changes to This Privacy Policy
 
 We may update this Privacy Policy from time to time. If we make significant changes, we will notify you through the Discord platform or by other means to give you the opportunity to review the changes before they become effective.
