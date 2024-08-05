@@ -28,6 +28,7 @@ Player Account Session Token: This is stored to keep your session active and to 
 4. Data Retention
 
 Email Address and Password: These are discarded immediately after the authentication process.
+
 Player Account Session Token: This is stored for the duration of your session and is discarded when you log out or after a predetermined period of inactivity.
 
 5. Data Security
