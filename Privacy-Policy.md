@@ -10,11 +10,11 @@ Welcome to the GoBattle.io BOT, developed by Samuel Marzin, also known as Kuwazy
 
 When you use the GoBattle.io BOT, we may collect the following information:
 
-Email Address (GoBattle.io): Required for authentication purposes.
+* Email Address (GoBattle.io): Required for authentication purposes.
 
-Password (GoBattle.io): Required for authentication purposes.
+* Password (GoBattle.io): Required for authentication purposes.
 
-Player Account Session Token: Used to maintain your authenticated session with the bot.
+* Player Account Session Token: Used to maintain your authenticated session with the bot.
 
 3. How We Use Your Information
 
