@@ -11,7 +11,9 @@ Welcome to the GoBattle.io BOT, developed by Samuel Marzin, also known as Kuwazy
 When you use the GoBattle.io BOT, we may collect the following information:
 
 Email Address (GoBattle.io): Required for authentication purposes.
+
 Password (GoBattle.io): Required for authentication purposes.
+
 Player Account Session Token: Used to maintain your authenticated session with the bot.
 
 3. How We Use Your Information
@@ -51,6 +53,9 @@ We may update this Privacy Policy from time to time. If we make significant chan
 If you have any questions or concerns about this Privacy Policy or our data practices, please contact us at:
 
 Developer Name: Samuel Marzin
+
 Nickname: Kuwazy
+
 Email: sammarzin22@gmail.com
+
 By using the GoBattle.io BOT, you acknowledge that you have read and understood this Privacy Policy and agree to the collection and use of your information as described herein.
