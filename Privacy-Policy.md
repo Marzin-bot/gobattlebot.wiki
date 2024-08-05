@@ -16,6 +16,7 @@ When you use the GoBattle.io BOT, we may collect the following information:
 
 * Player Account Session Token: Used to maintain your authenticated session with the bot.
 
+
 3. How We Use Your Information
 
 The information collected is used solely for the purpose of authenticating your GoBattle.io account with the GoBattle.io BOT. Specifically:
