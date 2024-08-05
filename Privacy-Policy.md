@@ -22,6 +22,7 @@ When you use the GoBattle.io BOT, we may collect the following information:
 The information collected is used solely for the purpose of authenticating your GoBattle.io account with the GoBattle.io BOT. Specifically:
 
 Email Address and Password: These are temporarily used to authenticate your account. They are not stored or retained after the authentication process is completed.
+
 Player Account Session Token: This is stored to keep your session active and to enable the bot to interact with your GoBattle.io account on your behalf.
 
 4. Data Retention
