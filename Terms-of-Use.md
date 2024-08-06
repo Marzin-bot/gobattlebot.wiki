@@ -8,7 +8,7 @@ Welcome to GoBattle.io BOT, a Discord bot developed by Samuel Marzin, also known
 
 2. Bot Description
 
-GoBattle.io BOT is a Discord bot designed to facilitate authentication with the GoBattle.io web browser game. The bot requires your email address and password to authenticate your account and uses the resulting session token to interact with your GoBattle.io account.
+GoBattle.io BOT is a Discord bot designed to provide utility data about the web browser game GoBattle.io. The bot needs your email address and password to authenticate your account and use the resulting session token to interact with your GoBattle.io account. Authentication is not required to use the BOT but you will have access to fewer features.
 
 3. User Responsibilities
 
