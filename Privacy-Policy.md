@@ -1,4 +1,4 @@
-Privacy Policy for GoBattle.io BOT
+# Privacy Policy for GoBattle.io BOT
 
 Effective Date: August 5, 2024
 
